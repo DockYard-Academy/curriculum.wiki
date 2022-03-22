@@ -4,13 +4,13 @@ Unfortunately, configuration and setup can often be different on everyone’s co
 We’ve done our best to include the necessary steps to get the curriculum up and running,
 But if you encounter a problem getting started, please raise an issue.
 
-### Set Up A Code Editor
+## Set Up A Code Editor
 It's recommended that you install Visual Studio Code as your primary code editor for this course.
 https://code.visualstudio.com/
 
 This enables collaborative 
 
-### Fork the Repo
+## Fork the Repo
 To create pull requests and submit changes to the curriculum, you will need your 
 fork of the project. A fork is a version of the project that you manage.
 
@@ -18,7 +18,7 @@ Fork the repo by clicking the **Fork** button in the top right corner on Github.
 
 ![image](https://user-images.githubusercontent.com/14877564/159566565-1d438bc2-3022-411b-8d9a-2c99f2742db1.png)
 
-### Install Github Desktop
+## Install Github Desktop
 
 While GitHub desktop is not required, it is the most straightforward git solution for a new user.
 
@@ -77,7 +77,7 @@ Elixir 1.13.3 (compiled with Erlang/OTP 24)
 Livebook 0.5.2
 ```
 
-### Create A Solutions Branch
+## Create A Solutions Branch
 It's wise to create a solutions branch to complete the reading and exercises.
 That way, if you want to submit a pull request to the curriculum, your main branch doesn't have any completed exercises or other changes.
 You generally don't want to do any work on the `main` branch of your fork.
@@ -108,7 +108,7 @@ git commit -m "finished boolean reading material"
 git push
 ```
 
-### Pull Updates
+## Pull Updates
 The course updates very frequently. You can `fetch upstream` to pull changes from the main DockYard-Academy Github into your fork.
 
 ![image](https://user-images.githubusercontent.com/14877564/159561096-055196f0-6639-4777-885d-5d0ada3a18df.png)
@@ -148,7 +148,7 @@ git merge main
 
 You may need to resolve any merge conflicts if they exist.
 
-### Creating A Pull Request
+## Creating A Pull Request
 
 To create a pull request, ensure your fork on github is up to date with DockYard-Academy.
 Then in your command line, ensure you are on the main branch and are up to date with the latest changes.

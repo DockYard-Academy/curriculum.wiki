@@ -7,8 +7,6 @@ But if you encounter a problem getting started, please raise an issue.
 It's recommended that you install Visual Studio Code as your primary code editor for this course.
 https://code.visualstudio.com/
 
-This enables collaborative 
-
 ## Fork the Repo
 To create pull requests and submit changes to the curriculum, you will need your 
 fork of the project. A fork is a version of the project that you manage.

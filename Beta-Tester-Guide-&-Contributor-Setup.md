@@ -1,4 +1,3 @@
-# Beta Tester & Contributor Setup
 Follow this guide to get the curriculum up and running on your machine.
 Unfortunately, configuration and setup can often be different on everyone’s computer.
 We’ve done our best to include the necessary steps to get the curriculum up and running,

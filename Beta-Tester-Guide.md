@@ -88,6 +88,25 @@ git checkout -b solutions
 ```
 
 Now you can work on solutions and exercises.
+## Run the Project
+
+Run the following in the project folder in your command line.
+
+```
+livebook server start.livemd
+```
+
+You should see the Course Outline page where you can find the reading materials and exercises for the course.
+
+![image](https://user-images.githubusercontent.com/14877564/159567236-bcce7c46-ffe3-4e21-8c56-0a2a046edeb0.png)
+
+As you complete reading material and exercises, you should commit and push your changes to the solutions branch.
+
+```
+git add .
+git commit -m "finished boolean reading material"
+git push
+```
 
 ### Pull Updates
 The course updates very frequently. You can `fetch upstream` to pull changes from the main DockYard-Academy Github into your fork.
@@ -127,4 +146,48 @@ And merge the latest changes from `main` into your solutions branch.
 git merge main
 ```
 
-You may need to resolve any merge conflicts if they exist. This is likely best done from your code editor (Visual Studio Code Recommended).
+You may need to resolve any merge conflicts if they exist.
+
+### Creating A Pull Request
+
+To create a pull request, ensure your fork on github is up to date with DockYard-Academy.
+Then in your command line, ensure you are on the main branch and are up to date with the latest changes.
+
+```
+git checkout main
+git pull
+```
+
+Create a new branch for your PR. Usually, it's common to name the branch after the changes you are going to make, or after the issue number that they
+are addressing. However, there is no strict format for branch names.
+
+```
+git checkout -b issue-6
+```
+
+Then write your feature, committing changes as you work.
+
+```
+git add .
+git commit -m "fixed typo in arithmetic section"
+```
+
+When you are ready push the changes.
+
+```
+git push
+```
+
+You may need to set upstream if you have not already.
+
+```
+git push --set-upstream origin issue-6
+```
+
+Go to your fork on GitHub. You should see an option to **Compare & pull request**.
+
+![image](https://user-images.githubusercontent.com/14877564/159568754-760385af-a137-4b33-8576-c296c7f7d0a0.png)
+
+Write your description and click **Create pull request**
+
+![image](https://user-images.githubusercontent.com/14877564/159569341-32a59146-a871-4f2c-980a-b6a4c087ada1.png)

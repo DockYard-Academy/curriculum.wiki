@@ -4,7 +4,7 @@ We’ve done our best to include the necessary steps to get the curriculum up an
 But if you encounter a problem getting started, please raise an issue.
 
 ## Set Up A Code Editor
-It's recommended that you install Visual Studio Code as your primary code editor for this course.
+We recommend you install Visual Studio Code as your primary code editor for this course.
 https://code.visualstudio.com/
 
 ## Fork the Repo
@@ -47,6 +47,7 @@ The command line differs depending on your operating system.
 
 Enter `elixir -v` in your command line to ensure your Elixir version is correct.
  It should be `1.13.3` or higher.
+
 ```
 Erlang/OTP 24 [erts-12.3] [source] [64-bit] [smp:8:8] [ds:8:8:10] [async-threads:1] [jit]
 
@@ -76,8 +77,9 @@ Livebook 0.5.2
 
 ## Create A Solutions Branch
 It's wise to create a solutions branch to complete the reading and exercises.
-That way, if you want to submit a pull request to the curriculum, your main branch doesn't have any completed exercises or other changes.
-You generally don't want to do any work on the `main` branch of your fork.
+That way, if you want to submit a pull request to the curriculum, your main branch doesn't 
+have any completed exercises or other changes.
+You generally don't want to work on the `main` branch of your fork.
 
 Go to the project folder in your terminal and run:
 ```
@@ -93,7 +95,7 @@ Run the following in the project folder in your command line.
 livebook server start.livemd
 ```
 
-You should see the Course Outline page where you can find the reading materials and exercises for the course.
+You should see the Course Outline page, where you can find the reading materials and exercises for the course.
 
 ![image](https://user-images.githubusercontent.com/14877564/159567236-bcce7c46-ffe3-4e21-8c56-0a2a046edeb0.png)
 
@@ -166,10 +168,10 @@ Then write your feature, committing changes as you work.
 
 ```
 git add .
-git commit -m "fixed typo in arithmetic section"
+git commit -m "fixed typo in the arithmetic section"
 ```
 
-When you are ready push the changes.
+When you are ready, push the changes.
 
 ```
 git push
@@ -194,7 +196,7 @@ If you are editing or creating course content, please follow this style guide:
 - Code keywords such as `defimpl`, `defprotocol`, and `end` should use backticks (``).
 - Important or new concepts should be in **bold** the first time you introduce them.
 - Use title case without a period in headers.
-- Code should be in an executable elixir cell unless it is pseudocode or it reduces the clarity of the lesson.
+Code should be in an executable elixir cell unless it is pseudocode or reduces the lesson's clarity.
 - Text should be run through [grammarly](https://app.grammarly.com/) to ensure correctness. The free features should be sufficient.
 - Lessons should have a **Setup** section for any necessary dependencies.
-- Each new major concept should be in its own section. Each section should strive to provide at least one student interaction portion, typically using the **Your Turn** heading.
+- Each major concept should have a new section. In addition, each section should provide at least one student interaction portion, typically using the **Your Turn** heading.

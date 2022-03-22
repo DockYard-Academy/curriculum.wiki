@@ -188,3 +188,13 @@ Go to your fork on GitHub. You should see an option to **Compare & pull request*
 Write your description and click **Create pull request**
 
 ![image](https://user-images.githubusercontent.com/14877564/159569341-32a59146-a871-4f2c-980a-b6a4c087ada1.png)
+
+## Writing Contribution Guide
+If you are editing or creating course content, please follow this style guide:
+- Code keywords such as `defimpl`, `defprotocol`, and `end` should use backticks (``).
+- Important or new concepts should be in **bold** the first time you introduce them.
+- Use title case without a period in headers.
+- Code should be in an executable elixir cell unless it is pseudocode or it reduces the clarity of the lesson.
+- Text should be run through [grammarly](https://app.grammarly.com/) to ensure correctness. The free features should be sufficient.
+- Lessons should have a **Setup** section for any necessary dependencies.
+- Each new major concept should be in its own section. Each section should strive to provide at least one student interaction portion, typically using the **Your Turn** heading.

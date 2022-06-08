@@ -130,26 +130,28 @@ git checkout main
 Then pull the latest changes onto your local main branch.
 
 ```
-git pull main
+git pull
 ```
 
-Then checkout into your solutions branch.
+You may choose to merge these changes into your solutions branch (`git checkout solutions && git merge main`). However, there are often breaking changes.
+To avoid these issues, you may choose to instead create a new solutions branch.
 
 ```
-git checkout solutions
+git checkout -b solutions2
 ```
 
-And merge the latest changes from `main` into your solutions branch.
+And merge the latest changes from `main` into your new solutions branch.
 
 ```
 git merge main
 ```
 
-You may need to resolve any merge conflicts if they exist.
+This way you can avoid merge conflicts, however old exercise solutions will only be on your old solutions branch. 
+For beta-testers, this shouldn't pose an issue.
 
 ## Creating A Pull Request
 
-To create a pull request, ensure your fork on github is up to date with DockYard-Academy.
+To create a pull request, ensure your fork on GitHub is up to date with DockYard-Academy.
 Then in your command line, ensure you are on the main branch and are up to date with the latest changes.
 
 ```
@@ -192,11 +194,20 @@ Write your description and click **Create pull request**
 ![image](https://user-images.githubusercontent.com/14877564/159569341-32a59146-a871-4f2c-980a-b6a4c087ada1.png)
 
 ## Writing Contribution Guide
-If you are editing or creating course content, please follow this style guide:
+
+Thanks to [@kianmeng](https://github.com/kianmeng) we now have automated spell checking on pull requests using [actions-codespell](https://github.com/codespell-project/actions-codespell). Each PR will also run an automated test workflow. Please ensure all workflows pass when making your PR.
+
+You may also choose to install [codespell](https://github.com/codespell-project/codespell) locally and use the following command to spellcheck your submissions.
+
+```
+codespell --skip="./utils/deps,./todo,./.git"
+```
+
+Please also keep the following writing tips in mind:
 - Code keywords such as `defimpl`, `defprotocol`, and `end` should use backticks (``).
-- Important or new concepts should be in **bold** the first time you introduce them.
-- Use title case without a period in headers.
-Code should be in an executable elixir cell unless it is pseudocode or reduces the lesson's clarity.
-- Text should be run through [grammarly](https://app.grammarly.com/) to ensure correctness. The free features should be sufficient.
-- Lessons should have a **Setup** section for any necessary dependencies.
-- Each major concept should have a new section. In addition, each section should provide at least one student interaction portion, typically using the **Your Turn** heading.
+- New concepts should be in **bold** the first time you introduce them, and should be explained.
+- Use title case without a period in headers. i.ei `"### Title"`.
+- Code should be in an executable elixir cell unless it is pseudocode or reduces the lesson's clarity.
+- Text should be run through [grammarly](https://app.grammarly.com/) or an alternative grammar checking program to ensure correctness. The free Grammarly features should be sufficient.
+- Lessons should have a hidden setup section for any necessary dependencies.
+- Each major concept should have a new section. In addition, each section should try to provide at least one student interaction portion, typically using the **Your Turn** heading.

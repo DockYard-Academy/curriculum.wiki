@@ -1,6 +1,4 @@
-# Git Instructions
-
-Speak with your Teacher if you would like support setting up git.
+Speak with your Teacher if you would like support. Unsafe usage of Git can lead to loss of progress on the curriculum.
 
 ## Clean Git Status
 

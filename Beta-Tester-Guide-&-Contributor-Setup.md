@@ -36,50 +36,15 @@ The command line differs depending on your operating system.
 - **Windows**: Search for Use the Command Prompt or the Powershell program. Generally, run in administrator mode to avoid permission issues. If you don't have a specific preference, then use Powershell.
 - **Mac or Linux**: Use the Terminal app.
 
-## Install Elixir
-- **Windows**: Download and install https://github.com/elixir-lang/elixir-windows-setup/releases/download/v2.2/elixir-websetup.exe
-- **Mac**: Enter `brew install elixir` in the Terminal.
-- **Ubuntu**: Enter the following in the Terminal: 
-  - `wget https://packages.erlang-solutions.com/erlang-solutions_2.0_all.deb && sudo dpkg -i erlang-solutions_2.0_all.deb`
-  - `sudo apt-get update`
-  - `sudo apt-get install esl-erlang`
-  - `sudo apt-get install elixir`
+## Install Elixir & Livebook
 
-Enter `elixir -v` in your command line to ensure your Elixir version is correct.
- It should be `1.13.3` or higher.
+You can follow the [QuickStart Guide](https://github.com/DockYard-Academy/beta_curriculum#quickstart) to see operating system-specific instructions and troubleshooting steps.
 
-```
-Erlang/OTP 24 [erts-12.3] [source] [64-bit] [smp:8:8] [ds:8:8:10] [async-threads:1] [jit]
-
-Elixir 1.13.3 (compiled with Erlang/OTP 24)
-```
-
-## Install Livebook
-In the command line, enter:
-
-```
-mix escript.install github livebook-dev/livebook
-```
-
-Run the following to ensure your livebook version is correct.
-```
-livebook -v
-```
-
-It should match the latest livebook version.
-```
-Erlang/OTP 24 [erts-12.3] [source] [64-bit] [smp:8:8] [ds:8:8:10] [async-threads:1] [jit]
-
-Elixir 1.13.3 (compiled with Erlang/OTP 24)
-
-Livebook 0.5.2
-```
+Alternatively, follow the latest [Elixir Installation](https://elixir-lang.org/install.html) and [Livebook Installation](https://livebook.dev/#install) guides online.
 
 ## Create A Solutions Branch
-It's wise to create a solutions branch to complete the reading and exercises.
-That way, if you want to submit a pull request to the curriculum, your main branch doesn't 
-have any completed exercises or other changes.
-You generally don't want to work on the `main` branch of your fork.
+
+Create a solutions branch to avoid polluting your main branch with completed exercises. This prevents issues if you want to contribute to the project.
 
 Go to the project folder in your terminal and run:
 ```
@@ -94,6 +59,8 @@ Run the following in the project folder in your command line.
 ```
 livebook server start.livemd
 ```
+
+Or, if you are using [Livebook Desktop](https://livebook.dev/#install) start the program using the Livebook Desktop Shortcut and use the file explorer to navigate to the `beta_curriculum` folder, then open the `start.livemd` file.
 
 You should see the Course Outline page, where you can find the reading materials and exercises for the course.
 
@@ -195,12 +162,18 @@ Write your description and click **Create pull request**
 
 ## Writing Contribution Guide
 
-Thanks to [@kianmeng](https://github.com/kianmeng) we now have automated spell checking on pull requests using [actions-codespell](https://github.com/codespell-project/actions-codespell). Each PR will also run an automated test workflow. Please ensure all workflows pass when making your PR.
+Thanks to [@kianmeng](https://github.com/kianmeng), we now have automated spell checking on pull requests using [actions-codespell](https://github.com/codespell-project/actions-codespell). Each PR will also run an automated test workflow. Please ensure all workflows pass when making your PR.
 
-You may also choose to install [codespell](https://github.com/codespell-project/codespell) locally and use the following command to spellcheck your submissions.
+You may also install [codespell](https://github.com/codespell-project/codespell) locally and use the following command to spellcheck your submissions.
 
 ```
-codespell --skip="./utils/deps,./todo,./.git"
+codespell --skip="./utils/deps/*,./.git/*,./utils/lib/assets/*"
+```
+
+Add the `-w` flag to fix all issues.
+
+```
+codespell --skip="./utils/deps/*,./.git/*,./utils/lib/assets/*" -w
 ```
 
 Please also keep the following writing tips in mind:

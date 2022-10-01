@@ -131,7 +131,13 @@ L[Local Repository]
 R --pull changes--> L
 ```
 
-Run the following command from your command line in the `beta_curriculum` folder to pull the latest changes.
+Changes must be pulled to your `main` branch on your local repository, so ensure you are on this branch by running the following from your command line in the `beta_curriculum` folder.
+
+```
+git checkout main
+```
+
+Then run the following command from your command line in the `beta_curriculum` folder to pull the latest changes.
 
 ```
 git pull
@@ -142,3 +148,14 @@ We recommend doing this regularly as we make significant changes daily.
 If you are running the project with Livebook, make sure you completely stop the Livebook project either by stopping it from the command line or closing the Desktop Application.
 
 <div style="background-color: lightcoral; font-weight: bold; padding: 1rem; color: black; margin: 1rem 0;">It is not enough to close the browser, you must stop the application otherwise you may retain an old version of opened files.</div>
+
+## Create a New Solutions Branch
+
+While in beta, we will make significant (possibly breaking) changes that may not merge nicely into your existing solutions branch. To get around this issue, we recommend you create a new solutions branch after updating. This way, you can save your old changes on the old solutions branch, but not deal with potential merge conflicts.
+
+Run the following in the command line from the `beta_curriculum` folder while on the `main` branch after updating to create a new solutions branch.
+You may choose any non-existing solutions branch name. For example, you might decide to name your solutions branch based on the current date i.e. `2022-09-30-solutions`.
+
+```
+git checkout -b 2022-09-30-solutions
+```

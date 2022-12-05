@@ -88,18 +88,7 @@ m --> b2
 m --> b3
 ```
 
-## Create A Solutions Branch
-
-Create a `solutions` branch. This is where you will store exercise solutions.
-
-Go to the project folder in your command line and run the following command.
-You may name your branch `solutions` or pick any name you like. Simply replace `solutions` below with your desired branch name.
-
-```
-git checkout -b solutions
-```
-
-Now you can work on solutions and exercises.
+Each lesson and exercise has instructions on how to create new branches.
 
 ## Run the Project
 
@@ -113,9 +102,9 @@ Or, if you are using [Livebook Desktop](https://livebook.dev/#install) start the
 
 You should see the Course Outline page, where you can find the reading materials and exercises for the course.
 
-## Update Main
+## How To Update Your Curriculum
 
-If we make significant changes to `main` you may want to update your fork to use the latest changes.
+If we make significant changes to `main` you may want to update your fork to use the latest changes. You will not have to do this the first time you setup the curriculum.
 
 Click the **Sync Fork** button from your forked repository on GitHub.
 
@@ -143,19 +132,8 @@ Then run the following command from your command line in the `beta_curriculum` f
 git pull
 ```
 
-We recommend doing this regularly as we make significant changes daily.
+While in beta, we recommend doing this regularly as we make significant changes daily.
 
 If you are running the project with Livebook, make sure you completely stop the Livebook project either by stopping it from the command line or closing the Desktop Application.
 
 <div style="background-color: lightcoral; font-weight: bold; padding: 1rem; color: black; margin: 1rem 0;">It is not enough to close the browser, you must stop the application otherwise you may retain an old version of opened files.</div>
-
-## Create a New Solutions Branch
-
-While in beta, we will make significant (possibly breaking) changes that may not merge nicely into your existing solutions branch. To get around this issue, we recommend you create a new solutions branch after updating. This way, you can save your old changes on the old solutions branch, but not deal with potential merge conflicts.
-
-Run the following in the command line from the `beta_curriculum` folder while on the `main` branch after updating to create a new solutions branch.
-You may choose any non-existing solutions branch name. For example, you might decide to name your solutions branch based on the current date i.e. `2022-09-30-solutions`.
-
-```
-git checkout -b 2022-09-30-solutions
-```

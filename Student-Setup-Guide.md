@@ -90,6 +90,29 @@ m --> b3
 
 Each lesson and exercise has instructions on how to create new branches.
 
+## Create A Solutions Branch
+
+Since you are only allowed one fork on GitHub, and you may wish to contribute to DockYard Academy in the future, we recommend you create a `solutions` branch. In each lesson/exercise you will be instructed on how to make a feature branch from your `solutions` branch.
+
+```mermaid
+flowchart BT
+m[main]
+s[solutions]
+b1[lesson-1]
+b2[lesson-2]
+b3[exercise-1]
+
+m --> b1
+m --> b2
+m --> b3
+```
+
+Run the following to create a `solutions` branch.
+
+```sh
+git checkout -b solutions
+```
+
 ## Run the Project
 
 Run the following in the project folder in your command line.

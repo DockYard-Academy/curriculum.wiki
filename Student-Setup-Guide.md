@@ -102,9 +102,10 @@ b1[lesson-1]
 b2[lesson-2]
 b3[exercise-1]
 
-m --> b1
-m --> b2
-m --> b3
+m --> s
+s --> b1
+s --> b2
+s --> b3
 ```
 
 Run the following to create a `solutions` branch.

@@ -1,1 +1,1 @@
-Welcome to the beta_curriculum wiki!
+Welcome to the DockYard Academy wiki!
